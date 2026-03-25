@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="350" height="350">
+<rect width="350" height="350" fill="white" x="0" y="0"/>
+
+<circle cx="110" cy="99" r="100" fill="tan"/>
+<circle cx="248" cy="280" r="100" fill="tan"/>
+<circle cx="325" cy="157" r="100" fill="tan"/>
+<circle cx="115" cy="260" r="100" fill="tan"/>
+<line x1="89" y1="55" x2="110" y2="99" stroke="darkgray"/>
+<line x1="89" y1="55" x2="58" y2="80" stroke="darkgray"/>
+<line x1="89" y1="55" x2="185" y2="67" stroke="darkgray"/>
+<line x1="89" y1="55" x2="150" y2="36" stroke="darkgray"/>
+<line x1="160" y1="231" x2="101" y2="261" stroke="darkgray"/>
+<line x1="160" y1="231" x2="137" y2="190" stroke="darkgray"/>
+<line x1="160" y1="231" x2="187" y2="194" stroke="darkgray"/>
+<line x1="160" y1="231" x2="115" y2="260" stroke="darkgray"/>
+<line x1="51" y1="298" x2="120" y2="337" stroke="darkgray"/>
+<line x1="51" y1="298" x2="101" y2="261" stroke="darkgray"/>
+<line x1="51" y1="298" x2="27" y2="240" stroke="darkgray"/>
+<line x1="51" y1="298" x2="75" y2="327" stroke="darkgray"/>
+<line x1="51" y1="298" x2="115" y2="260" stroke="darkgray"/>
+<line x1="120" y1="337" x2="101" y2="261" stroke="darkgray"/>
+<line x1="120" y1="337" x2="75" y2="327" stroke="darkgray"/>
+<line x1="120" y1="337" x2="115" y2="260" stroke="darkgray"/>
+<line x1="110" y1="99" x2="58" y2="80" stroke="darkgray"/>
+<line x1="110" y1="99" x2="137" y2="190" stroke="darkgray"/>
+<line x1="110" y1="99" x2="185" y2="67" stroke="darkgray"/>
+<line x1="110" y1="99" x2="150" y2="36" stroke="darkgray"/>
+<line x1="101" y1="261" x2="137" y2="190" stroke="darkgray"/>
+<line x1="101" y1="261" x2="27" y2="240" stroke="darkgray"/>
+<line x1="101" y1="261" x2="75" y2="327" stroke="darkgray"/>
+<line x1="101" y1="261" x2="115" y2="260" stroke="darkgray"/>
+<line x1="327" y1="205" x2="325" y2="157" stroke="darkgray"/>
+<line x1="327" y1="205" x2="295" y2="216" stroke="darkgray"/>
+<line x1="304" y1="85" x2="325" y2="157" stroke="darkgray"/>
+<line x1="268" y1="329" x2="248" y2="280" stroke="darkgray"/>
+<line x1="137" y1="190" x2="187" y2="194" stroke="darkgray"/>
+<line x1="137" y1="190" x2="115" y2="260" stroke="darkgray"/>
+<line x1="185" y1="67" x2="150" y2="36" stroke="darkgray"/>
+<line x1="187" y1="194" x2="115" y2="260" stroke="darkgray"/>
+<line x1="27" y1="240" x2="75" y2="327" stroke="darkgray"/>
+<line x1="27" y1="240" x2="115" y2="260" stroke="darkgray"/>
+<line x1="248" y1="280" x2="295" y2="216" stroke="darkgray"/>
+<line x1="75" y1="327" x2="115" y2="260" stroke="darkgray"/>
+<line x1="325" y1="157" x2="295" y2="216" stroke="darkgray"/>
+<circle cx="110" cy="99" r="100" fill="none" stroke="black" stroke-dasharray="10,10"/>
+<circle cx="248" cy="280" r="100" fill="none" stroke="black" stroke-dasharray="10,10"/>
+<circle cx="325" cy="157" r="100" fill="none" stroke="black" stroke-dasharray="10,10"/>
+<circle cx="115" cy="260" r="100" fill="none" stroke="black" stroke-dasharray="10,10"/>
+<circle cx="89" cy="55" r="4" fill="black" />
+<circle cx="160" cy="231" r="4" fill="black" />
+<circle cx="51" cy="298" r="4" fill="black" />
+<circle cx="120" cy="337" r="4" fill="black" />
+<circle cx="110" cy="99" r="4" fill="red" />
+<circle cx="101" cy="261" r="4" fill="black" />
+<circle cx="327" cy="205" r="4" fill="black" />
+<circle cx="304" cy="85" r="4" fill="black" />
+<circle cx="58" cy="80" r="4" fill="black" />
+<circle cx="268" cy="329" r="4" fill="black" />
+<circle cx="137" cy="190" r="4" fill="black" />
+<circle cx="185" cy="67" r="4" fill="black" />
+<circle cx="187" cy="194" r="4" fill="black" />
+<circle cx="27" cy="240" r="4" fill="black" />
+<circle cx="248" cy="280" r="4" fill="red" />
+<circle cx="75" cy="327" r="4" fill="black" />
+<circle cx="325" cy="157" r="4" fill="red" />
+<circle cx="150" cy="36" r="4" fill="black" />
+<circle cx="115" cy="260" r="4" fill="red" />
+<circle cx="295" cy="216" r="4" fill="black" />
+<text x="94" y="60">0</text>
+<text x="165" y="236">1</text>
+<text x="56" y="303">2</text>
+<text x="125" y="342">3</text>
+<text x="115" y="104">4</text>
+<text x="106" y="266">5</text>
+<text x="332" y="210">6</text>
+<text x="309" y="90">7</text>
+<text x="63" y="85">8</text>
+<text x="273" y="334">9</text>
+<text x="142" y="195">10</text>
+<text x="190" y="72">11</text>
+<text x="192" y="199">12</text>
+<text x="32" y="245">13</text>
+<text x="253" y="285">14</text>
+<text x="80" y="332">15</text>
+<text x="330" y="162">16</text>
+<text x="155" y="41">17</text>
+<text x="120" y="265">18</text>
+<text x="300" y="221">19</text>
+
+</svg>
